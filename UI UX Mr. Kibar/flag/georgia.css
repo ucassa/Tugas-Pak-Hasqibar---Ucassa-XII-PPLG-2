@@ -1,0 +1,37 @@
+.bapak{
+    width: 560;
+    height: 350;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid;
+}
+.bg1{
+    position: absolute;
+    left:310
+}
+
+.bg2{
+    position: absolute;
+}
+
+.bg3{
+    position: absolute;
+    top: 210;
+    left: 310;
+}
+
+.bg4{
+    position: absolute;
+    top:210;
+}
+.atas{
+
+height: 50px;
+width: 50px;
+}
+.bawah{
+    
+height: 50px;
+width: 50px;
+}

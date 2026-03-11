@@ -1,0 +1,39 @@
+.flag {
+  width: 400px;
+  height: 250px;
+  background-color: black;
+  border: 2px solid;
+  display: flex;
+  flex-direction: column;
+}
+.back_top {
+  height: 50%;
+  width: 100%;
+  background-color: white;
+}
+.back_bottom {
+  background-color: red;
+  /* position: relative; */
+  height: 50%;
+  width: 100%;
+}
+.circle_atas {
+  background-color: red;
+  width: 70px;
+  height: 40px;
+  border: 1px solid;
+  position: absolute;
+  left: 60;
+  top: 95;
+  border-radius: 100px 100px 0px 0px;
+}
+.circle_bawah {
+  background-color: white;
+  height: 40px;
+  width: 70px;
+  border: 1px solid;
+  position: absolute;
+  left: 60;
+  top: 135;
+  border-radius: 0px 0px 100px 100px;
+}
